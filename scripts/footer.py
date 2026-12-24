@@ -1,4 +1,3 @@
-import utils.session
 import re
 import sys
 
